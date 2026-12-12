@@ -47,7 +47,7 @@ export OPENAI_API_KEY="你的_API_KEY"
 
 - **免费下载安装注册**：[cscxigua.com/download.html](https://cscxigua.com/download.html)
 - **无需先充值**：登录后点左侧「连接自己的模型 → 添加模型」，直接接你已有的 DeepSeek / OpenAI / Claude / Gemini / 千问 / 混元 / Kimi / GLM / 豆包 / Grok 或自定义中转，也可以直接登录已购官方订阅（Google / ChatGPT / Claude Code）。
-- **新用户试用**：注册即送 **¥1 商城试用额度（仅限 GPT-6.2 Sol 对话）**，先拿手上的日常工作（整理文件、写通知、改文案、修图）跑通再决定。
+- **新用户试用**：注册即送 **¥1 体验额度，可用于全站所有模型**，先拿手上的日常工作（整理文件、写通知、改文案、修图）跑通再决定。
 
 ---
 
